@@ -1,0 +1,29 @@
+# 個人設定・機密情報
+settings.json
+settings.local.json
+*.local.json
+
+# セッション・ログ
+sessions/
+log-md/
+*.jsonl
+
+# キャッシュ・一時ファイル
+__pycache__/
+*.pyc
+.obsidian/
+.trash/
+.playwright-mcp/
+backup/
+_ul/
+
+# APIキー・認証情報
+*api_key*
+*secret*
+*.env
+config/
+
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db
